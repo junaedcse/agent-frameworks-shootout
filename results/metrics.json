@@ -1,0 +1,58 @@
+{
+  "plain_python": {
+    "correct": true,
+    "model_calls": 3,
+    "prompt_tokens": 1278,
+    "message_tokens": 516,
+    "tool_schema_tokens": 762,
+    "overhead_ms_p50": 0.393,
+    "overhead_ms_p95": 0.507,
+    "cold_import_ms": 29.4,
+    "transitive_dependencies": 0,
+    "implementation_loc": 35,
+    "token_overhead_vs_plain": 0.0
+  },
+  "langchain_core": {
+    "correct": true,
+    "model_calls": 3,
+    "prompt_tokens": 1415,
+    "message_tokens": 653,
+    "tool_schema_tokens": 762,
+    "overhead_ms_p50": 8.025,
+    "overhead_ms_p95": 9.86,
+    "cold_import_ms": 586.4,
+    "transitive_dependencies": 33,
+    "implementation_loc": 19,
+    "token_overhead_vs_plain": 0.107
+  },
+  "langgraph": {
+    "correct": true,
+    "model_calls": 3,
+    "prompt_tokens": 1448,
+    "message_tokens": 686,
+    "tool_schema_tokens": 762,
+    "overhead_ms_p50": 14.161,
+    "overhead_ms_p95": 16.011,
+    "cold_import_ms": 2096.6,
+    "transitive_dependencies": 38,
+    "implementation_loc": 13,
+    "token_overhead_vs_plain": 0.133
+  },
+  "autogen_agentchat": {
+    "correct": true,
+    "model_calls": 3,
+    "prompt_tokens": 1688,
+    "message_tokens": 656,
+    "tool_schema_tokens": 1032,
+    "overhead_ms_p50": 7.293,
+    "overhead_ms_p95": 8.832,
+    "cold_import_ms": 831.5,
+    "transitive_dependencies": 12,
+    "implementation_loc": 24,
+    "token_overhead_vs_plain": 0.321
+  },
+  "not_measured": {
+    "crewai": "native dependency google-re2 failed to build on the benchmark machine",
+    "llama_index": "native dependency greenlet failed to build on the benchmark machine"
+  }
+}
